@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="1000.0" prefWidth="1800.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="me.varvara.esdnevnik.ui.controller.admin.AdminController">
+    <AnchorPane prefHeight="80.0" prefWidth="1800.0" style="-fx-background-color: white;">
+        <children>
+            <HBox alignment="CENTER" prefHeight="80.0" spacing="25.0">
+                <children>
+                    <Button fx:id="btnHome" disable="true" mnemonicParsing="false" onAction="#home" prefHeight="60.0" prefWidth="200.0" style="-fx-background-radius: 50;" text="Početna">
+                        <font>
+                            <Font name="System Bold" size="25.0" />
+                        </font>
+                    </Button>
+                    <Button fx:id="btnUsers" mnemonicParsing="false" onAction="#users" prefHeight="60.0" style="-fx-background-radius: 50;" text="Rad sa korisnicima">
+                        <font>
+                            <Font name="System Bold" size="25.0" />
+                        </font>
+                    </Button>
+                </children>
+                <padding>
+                    <Insets left="20.0" right="20.0" />
+                </padding>
+            </HBox>
+              <Button fx:id="btnLogout" layoutX="1586.0" layoutY="10.0" mnemonicParsing="false" onAction="#logout" prefHeight="60.0" prefWidth="200.0" style="-fx-background-radius: 50;" text="Logout">
+                  <font>
+                      <Font name="System Bold" size="25.0" />
+                  </font>
+              </Button>
+        </children>
+    </AnchorPane>
+    <AnchorPane fx:id="mainWindow" layoutY="80.0" prefHeight="920.0" prefWidth="1800.0" />
+</AnchorPane>

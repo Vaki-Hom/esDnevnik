@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="1000.0" prefWidth="1800.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="me.varvara.esdnevnik.ui.controller.student.GradesController">
+   <children>
+      <Label layoutX="30.0" layoutY="30.0" text="Ocene">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tblGrades" layoutX="30.0" layoutY="90.0" prefHeight="880.0" prefWidth="1740.0">
+        <columns>
+          <TableColumn fx:id="tbcSubject" prefWidth="290.0" text="Premet" />
+          <TableColumn fx:id="tbcKontrolni" prefWidth="290.0" text="Kontrolni" />
+            <TableColumn fx:id="tbcOdgovaranje" prefWidth="290.0" text="Odgovaranje" />
+            <TableColumn fx:id="tbcAktivnost" prefWidth="290.0" text="Aktivnost" />
+            <TableColumn fx:id="tbcPismeni" prefWidth="290.0" text="Pismeni" />
+            <TableColumn fx:id="tbcZakljucna" prefWidth="290.0" text="Zakljucna ocena" />
+        </columns>
+      </TableView>
+   </children>
+</AnchorPane>

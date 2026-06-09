@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="920.0" prefWidth="1800.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="me.varvara.esdnevnik.ui.controller.admin.UsersController">
+    <children>
+        <VBox alignment="TOP_CENTER" prefHeight="920.0" prefWidth="500.0" spacing="30.0" style="-fx-background-color: d4d4d4;">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+            <children>
+                <VBox prefWidth="100.0">
+                    <children>
+                        <Label text="Pretraga:">
+                            <font>
+                                <Font size="30.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="txfSearch" prefHeight="40.0" style="-fx-font-size: 18;" />
+                    </children>
+                </VBox>
+                <ListView fx:id="lstStudents" prefHeight="764.0" prefWidth="460.0" style="-fx-font-size: 18;" />
+            </children>
+        </VBox>
+      <VBox alignment="TOP_CENTER" layoutX="520.0" layoutY="20.0" prefHeight="880.0" prefWidth="620.0" style="-fx-background-color: e2e2e2; -fx-background-radius: 30;">
+         <children>
+            <Label text="Dodaj novog korisnika">
+               <font>
+                  <Font name="System Bold" size="30.0" />
+               </font>
+            </Label>
+            <GridPane prefHeight="550.0" prefWidth="580.0">
+              <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="303.3333740234375" minWidth="10.0" prefWidth="186.66668701171875" />
+                <ColumnConstraints hgrow="SOMETIMES" maxWidth="435.33331298828125" minWidth="10.0" prefWidth="393.33331298828125" />
+              </columnConstraints>
+              <rowConstraints>
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+              </rowConstraints>
+               <children>
+                  <Label text="Tip korisnika:">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="17.0" text="Ime:" GridPane.rowIndex="3">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="47.0" text="Prezime:" GridPane.rowIndex="4">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="77.0" text="Email:" GridPane.rowIndex="5">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="107.0" text="Telefon:" GridPane.rowIndex="6">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="137.0" text="Odeljenje:" GridPane.rowIndex="7">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="167.0" text="Predmet:" GridPane.rowIndex="8">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <ChoiceBox fx:id="chbSubject" prefHeight="35.0" prefWidth="430.0" style="-fx-background-color: white;" GridPane.columnIndex="1" GridPane.rowIndex="8" />
+                  <ChoiceBox fx:id="chbClass" prefHeight="35.0" prefWidth="430.0" style="-fx-background-color: white;" GridPane.columnIndex="1" GridPane.rowIndex="7" />
+                  <ChoiceBox fx:id="chbType" prefHeight="35.0" prefWidth="430.0" style="-fx-background-color: white;" GridPane.columnIndex="1" />
+                  <TextField fx:id="txfFirstname" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                  <TextField fx:id="txfLastname" layoutX="320.0" layoutY="43.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                  <TextField fx:id="txfEmail" layoutX="320.0" layoutY="73.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                  <TextField fx:id="txfPhone" layoutX="320.0" layoutY="103.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="6" />
+                  <Label layoutX="10.0" layoutY="207.0" text="Korisničko ime:" GridPane.rowIndex="1">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="85.0" text="Lozinka:" GridPane.rowIndex="2">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txfUsername" layoutX="186.0" layoutY="207.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  <PasswordField fx:id="pwfPassword" prefHeight="35.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+               </children>
+            </GridPane>
+            <HBox maxWidth="350.0" spacing="50.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#clear" prefHeight="75.0" prefWidth="150.0" style="-fx-background-radius: 50;" text="Obriši sve">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Button>
+                  <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#add" prefHeight="75.0" prefWidth="150.0" style="-fx-background-radius: 50;" text="Dodaj">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Button>
+               </children>
+               <VBox.margin>
+                  <Insets top="50.0" />
+               </VBox.margin>
+            </HBox>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </VBox>
+      <VBox alignment="TOP_CENTER" layoutX="1160.0" layoutY="20.0" prefHeight="880.0" prefWidth="620.0" style="-fx-background-color: e2e2e2; -fx-background-radius: 30;">
+         <children>
+            <Label text="Izmeni korisničke podatke">
+               <font>
+                  <Font name="System Bold" size="30.0" />
+               </font>
+            </Label>
+            <GridPane prefHeight="400.0" prefWidth="580.0">
+               <columnConstraints>
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="303.3333740234375" minWidth="10.0" prefWidth="176.3333740234375" />
+                  <ColumnConstraints hgrow="SOMETIMES" maxWidth="435.33331298828125" minWidth="10.0" prefWidth="403.6666259765625" />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                  <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               </rowConstraints>
+               <children>
+                  <Label layoutX="10.0" layoutY="17.0" text="Ime:" GridPane.rowIndex="1">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="47.0" text="Prezime:" GridPane.rowIndex="2">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="77.0" text="Email:" GridPane.rowIndex="3">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="10.0" layoutY="107.0" text="Telefon:" GridPane.rowIndex="4">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txfEditFirstname" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                  <TextField fx:id="txfEditLastname" layoutX="320.0" layoutY="43.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                  <TextField fx:id="txfEditEmail" layoutX="320.0" layoutY="73.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                  <TextField fx:id="txfEditPhone" layoutX="320.0" layoutY="103.0" prefHeight="35.0" prefWidth="430.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                  <Label layoutX="10.0" layoutY="85.0" text="Lozinka:">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Label>
+                  <PasswordField fx:id="pwfEditPassword" prefHeight="35.0" GridPane.columnIndex="1" />
+               </children>
+            </GridPane>
+            <HBox maxWidth="350.0" spacing="50.0">
+               <children>
+                  <Button mnemonicParsing="false" onAction="#cancel" prefHeight="75.0" prefWidth="150.0" style="-fx-background-radius: 50;" text="Poništi">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Button>
+                  <Button layoutX="10.0" layoutY="10.0" mnemonicParsing="false" onAction="#commit" prefHeight="75.0" prefWidth="150.0" style="-fx-background-radius: 50;" text="Izmeni">
+                     <font>
+                        <Font size="25.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </VBox>
+    </children>
+</AnchorPane>
